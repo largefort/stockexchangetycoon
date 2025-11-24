@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#000000">
+  <title>Exchange Tycoon</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <div id="header">
+      <div class="header-top">
+        <div class="stat-group">
+          <div class="stat">
+            <span class="value" id="cash">$1,000</span>
+            <span class="label" data-i18n="header.cash">Cash</span>
+          </div>
+        </div>
+        <select id="language-select" class="language-select">
+          <option value="en">🇬🇧 EN</option>
+          <option value="is">🇮🇸 IS</option>
+          <option value="es">🇪🇸 ES</option>
+          <option value="de">🇩🇪 DE</option>
+          <option value="gr">🇬🇷 GR</option>
+        </select>
+        <div class="level-badge" id="level-badge">
+          <div class="level-num">1</div>
+        </div>
+      </div>
+      <div class="xp-bar-container">
+        <div class="xp-bar" id="xp-bar"></div>
+        <div class="xp-text" id="xp-text">0 / 100 XP</div>
+      </div>
+    </div>
+
+    <div id="main-content">
+      <div id="left-panel">
+        <div id="ticker-container">
+          <div class="ticker-label" data-i18n="ticker.label">LIVE MARKET</div>
+          <div class="ticker-wrap">
+            <div class="ticker" id="ticker"></div>
+          </div>
+        </div>
+
+        <div id="chart-container">
+          <canvas id="candlestick-chart"></canvas>
+          <div class="chart-controls">
+            <select id="chart-stock-select" class="chart-select"></select>
+          </div>
+        </div>
+      </div>
+
+      <div id="trade-panel">
+        <div class="panel-handle"></div>
+        <div class="tab-nav">
+          <button class="tab active" data-tab="market">
+            <img src="market_icon.png" alt="" class="tab-icon-img">
+            <span data-i18n="tabs.market">Market</span>
+          </button>
+          <button class="tab" data-tab="owned">
+            <span class="tab-icon">💰</span>
+            <span data-i18n="tabs.holdings">Holdings</span>
+          </button>
+        </div>
+        
+        <div class="tab-content active" data-tab="market">
+          <div id="market-stocks"></div>
+        </div>
+        
+        <div class="tab-content" data-tab="owned">
+          <div id="owned-stocks"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Android-style toast notifications -->
+  <div id="toast-container"></div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
+

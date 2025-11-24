@@ -1,0 +1,26 @@
+/* Refactored into modular CSS files - see modules/styles/ directory */
+/* Importing all component stylesheets */
+
+@import url('modules/styles/base.css');
+@import url('modules/styles/header.css');
+@import url('modules/styles/layout.css');
+@import url('modules/styles/ticker.css');
+@import url('modules/styles/chart.css');
+@import url('modules/styles/trade-panel.css');
+@import url('modules/styles/stock-card.css');
+@import url('modules/styles/toast.css');
+@import url('modules/styles/tutorial.css');
+@import url('modules/styles/responsive.css');
+
+/* All component styles have been moved to modular files:
+   - base.css: reset, body, scrollbar, app container
+   - header.css: header, stats, level badge, xp bar, language selector
+   - layout.css: main-content, left-panel layouts
+   - ticker.css: ticker container, items, animations
+   - chart.css: chart container, canvas, controls
+   - trade-panel.css: panel, tabs, tab navigation
+   - stock-card.css: stock cards, buttons, quantity controls
+   - toast.css: toast notifications and animations
+   - tutorial.css: tutorial tooltips and highlights
+   - responsive.css: all media queries and desktop optimizations
+*/
