@@ -1,0 +1,41 @@
+{
+  "header": {
+    "cash": "Bargeld",
+    "level": "Stufe"
+  },
+  "xp": {
+    "progress": "{{current}} / {{next}} XP"
+  },
+  "ticker": {
+    "label": "LIVE-MARKT"
+  },
+  "tabs": {
+    "market": "Markt",
+    "holdings": "Bestände"
+  },
+  "stock": {
+    "buy": "Kaufen",
+    "sell": "Verkaufen"
+  },
+  "empty": {
+    "holdings": "Noch keine Bestände"
+  },
+  "stocks": {
+    "TECH": "TechKonzern",
+    "ENRG": "Energie AG",
+    "BANK": "MegaBank",
+    "ROBO": "RoboTech",
+    "BIO": "BioLeben",
+    "AERO": "LuftRaum",
+    "FOOD": "LebensmittelKette",
+    "AUTO": "AutoFahren",
+    "JEG": "Jafet Egill Spiele",
+    "MINE": "BergbauCo",
+    "PHARM": "PharmaLeben",
+    "CYBER": "CyberSicher",
+    "MEDIA": "MediaNetz",
+    "RETAIL": "EinzelMax",
+    "CLOUD": "WolkenTech"
+  }
+}
+

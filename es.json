@@ -1,0 +1,41 @@
+{
+  "header": {
+    "cash": "Efectivo",
+    "level": "Nivel"
+  },
+  "xp": {
+    "progress": "{{current}} / {{next}} XP"
+  },
+  "ticker": {
+    "label": "MERCADO EN VIVO"
+  },
+  "tabs": {
+    "market": "Mercado",
+    "holdings": "Tenencias"
+  },
+  "stock": {
+    "buy": "Comprar",
+    "sell": "Vender"
+  },
+  "empty": {
+    "holdings": "Sin tenencias aún"
+  },
+  "stocks": {
+    "TECH": "TecnoCorp",
+    "ENRG": "Energía SA",
+    "BANK": "MegaBanco",
+    "ROBO": "RoboTech",
+    "BIO": "BioVida",
+    "AERO": "AeroEspacio",
+    "FOOD": "CadenaAlimentos",
+    "AUTO": "AutoConducción",
+    "JEG": "Jafet Egill Juegos",
+    "MINE": "MineriaCo",
+    "PHARM": "FarmaVida",
+    "CYBER": "CiberSeg",
+    "MEDIA": "MediaRed",
+    "RETAIL": "VentaMax",
+    "CLOUD": "NubeTech"
+  }
+}
+

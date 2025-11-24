@@ -1,0 +1,41 @@
+{
+  "header": {
+    "cash": "Cash",
+    "level": "Level"
+  },
+  "xp": {
+    "progress": "{{current}} / {{next}} XP"
+  },
+  "ticker": {
+    "label": "LIVE MARKET"
+  },
+  "tabs": {
+    "market": "Market",
+    "holdings": "Holdings"
+  },
+  "stock": {
+    "buy": "Buy",
+    "sell": "Sell"
+  },
+  "empty": {
+    "holdings": "No holdings yet"
+  },
+  "stocks": {
+    "TECH": "TechCorp",
+    "ENRG": "Energy Inc",
+    "BANK": "MegaBank",
+    "ROBO": "RoboTech",
+    "BIO": "BioLife",
+    "AERO": "AeroSpace",
+    "FOOD": "FoodChain",
+    "AUTO": "AutoDrive",
+    "JEG": "Jafet Egill Games",
+    "MINE": "MiningCo",
+    "PHARM": "PharmaLife",
+    "CYBER": "CyberSec",
+    "MEDIA": "MediaNet",
+    "RETAIL": "RetailMax",
+    "CLOUD": "CloudTech"
+  }
+}
+
