@@ -1,0 +1,41 @@
+{
+  "header": {
+    "cash": "Reiðufé",
+    "level": "Stig"
+  },
+  "xp": {
+    "progress": "{{current}} / {{next}} XP"
+  },
+  "ticker": {
+    "label": "BEINN MARKAÐUR"
+  },
+  "tabs": {
+    "market": "Markaður",
+    "holdings": "Eignir"
+  },
+  "stock": {
+    "buy": "Kaupa",
+    "sell": "Selja"
+  },
+  "empty": {
+    "holdings": "Engar eignir ennþá"
+  },
+  "stocks": {
+    "TECH": "TækniHf",
+    "ENRG": "Orka Hf",
+    "BANK": "MegaBanki",
+    "ROBO": "VélmennaTækni",
+    "BIO": "LífLíf",
+    "AERO": "Geimferðir",
+    "FOOD": "MatKeðja",
+    "AUTO": "BílaAkstur",
+    "JEG": "Jafet Egill Leikir",
+    "MINE": "NámaFyrirtæki",
+    "PHARM": "LyfjaBúð",
+    "CYBER": "NetÖryggi",
+    "MEDIA": "MiðlaNet",
+    "RETAIL": "SmásalaMax",
+    "CLOUD": "SkýjaTækni"
+  }
+}
+
